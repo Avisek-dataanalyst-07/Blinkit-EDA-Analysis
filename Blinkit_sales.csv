@@ -1,0 +1,21 @@
+order_id,product_name,category,price,quantity,total_sales,delivery_time_mins,customer_rating,city,payment_method
+ORD001,Amul Taaza Milk,Dairy,52,2,104,8,4.5,Kolkata,UPI
+ORD002,Happy Happy Biscuits,Snacks,10,5,50,12,4.8,Kolkata,UPI
+ORD003,Nutrela Soy Chunks (500g),Health,85,1,85,10,4.2,Delhi,Card
+ORD004,Mother Dairy Curd,Dairy,35,2,70,9,4.9,Kolkata,Cash
+ORD005,Aashirvaad Atta (5kg),Staples,210,1,210,15,4.7,Mumbai,UPI
+ORD006,Lays Classic Salted,Snacks,20,3,60,7,4,Kolkata,UPI
+ORD007,Farm Fresh Eggs (12 pack),Dairy,80,1,80,11,4.6,Delhi,UPI
+ORD008,Saffola Gold Oil (1L),Staples,195,2,390,14,4.5,Kolkata,Card
+ORD009,Happy Happy Biscuits,Snacks,10,10,100,8,4.9,Mumbai,UPI
+ORD010,High Protein Soy Milk,Health,120,1,120,9,4.1,Kolkata,Card
+ORD011,Maggi Masala (4 pack),Snacks,56,2,112,6,4.8,Delhi,UPI
+ORD012,Red Label Tea (500g),Staples,250,1,250,13,4.4,Mumbai,Cash
+ORD013,Amul Taaza Milk,Dairy,52,4,208,10,4.5,Kolkata,UPI
+ORD014,Nutrela Soy Chunks (500g),Health,85,2,170,11,4.3,Kolkata,Card
+ORD015,Britannia Bourbon,Snacks,30,2,60,7,4.2,Delhi,UPI
+ORD016,Fortune Basmati Rice (1kg),Staples,150,1,150,16,4.6,Mumbai,Card
+ORD017,Mother Dairy Curd,Dairy,35,3,105,8,4.7,Kolkata,UPI
+ORD018,Haldiram Bhujia (400g),Snacks,105,1,105,10,4.5,Delhi,Cash
+ORD019,MuscleBlaze Whey Protein,Health,1899,1,1899,18,4.9,Mumbai,Card
+ORD020,Happy Happy Biscuits,Snacks,10,4,40,7,4.8,Kolkata,UPI
